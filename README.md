@@ -1,13 +1,6 @@
 Hi!  I'm Alper
 ======================================================================================================================================
 
-Frontend Developer
-------------------
-
-I have worked in the IT industry for many years. I've been in the software industry for the past few years. I'm still in pursuit of learning new things about frontend development.
-
-* 🌍  Ankara , Turkey
-* 🖥️  LinkedIn [linkedin.com/in/alper-aktas](https://www.linkedin.com/in/alper-aktas)
 
 
 ### Skills
